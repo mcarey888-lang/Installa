@@ -1,0 +1,14 @@
+{
+  "name": "@installa/web",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Installa customer and admin web dashboard (React + Vite)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

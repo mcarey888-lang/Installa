@@ -1,0 +1,15 @@
+{
+  "name": "@installa/api",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Shared API client layer — typed hooks, schemas, and error handling for the Installa platform",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "react": "*"
+  },
+  "devDependencies": {}
+}

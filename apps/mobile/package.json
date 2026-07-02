@@ -1,0 +1,15 @@
+{
+  "name": "@installa/mobile",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Installa installer mobile app (Expo / React Native)",
+  "main": "expo-router/entry",
+  "scripts": {
+    "dev": "expo start",
+    "build:android": "eas build --platform android",
+    "build:ios": "eas build --platform ios",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

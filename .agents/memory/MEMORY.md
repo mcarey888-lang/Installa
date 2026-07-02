@@ -1,0 +1,1 @@
+- [Installa monorepo architecture](installa-architecture.md) — apps/ + packages/ structure, doc conventions, AI rulebook location
